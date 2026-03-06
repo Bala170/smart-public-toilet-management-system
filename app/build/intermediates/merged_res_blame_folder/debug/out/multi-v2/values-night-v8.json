@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.smarttoilet.app-mergeDebugResources-75:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\BALAMURUGAN S V\\.gradle\\caches\\transforms-3\\9961555fcb3fa3695fed213568f72de9\\transformed\\core-splashscreen-1.0.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "85",
+                        "endOffsets": "136"
+                    }
+                }
+            ]
+        }
+    ]
+}
